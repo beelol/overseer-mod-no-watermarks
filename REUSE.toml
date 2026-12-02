@@ -1,0 +1,10 @@
+version = 1
+SPDX-PackageName = "overseer-mod-no-watermarks"
+SPDX-PackageSupplier = "STATION 42 INTERACTIVE LLC"
+
+# The licence and copyright of every file in the repository, checked by `reuse lint`.
+[[annotations]]
+path = "**"
+precedence = "override"
+SPDX-FileCopyrightText = "STATION 42 INTERACTIVE LLC"
+SPDX-License-Identifier = "MIT OR Apache-2.0"
