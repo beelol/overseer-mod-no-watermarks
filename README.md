@@ -1,8 +1,8 @@
 # No watermarks
 
-An Overseer mod that keeps agents' commits, pull requests and branch names plain.
+A mod for [Overseer](https://beelol.github.io/overseer-site/), a Mac app for running coding agents. It keeps agents' commits, pull requests and branch names plain.
 
-Install in Overseer's Mods list with `github.com/beelol/overseer-mod-no-watermarks@v1.2.0`. It starts on for agents and for Overseer itself.
+To install it, open the Mods menu in Overseer, choose **Install from GitHub…** and enter `github.com/beelol/overseer-mod-no-watermarks@v1.2.0`. It starts on for agents and for Overseer itself.
 
 ## What is enforced, and where
 
